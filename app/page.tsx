@@ -7,6 +7,7 @@ import { Features } from '@/components/sections/Features';
 import { SocialProof } from '@/components/sections/SocialProof';
 import { AllInOne } from '@/components/sections/AllInOne';
 import { FAQ } from '@/components/sections/FAQ';
+import { GoogleAgenda } from '@/components/sections/GoogleAgenda';
 // import { Pricing } from '@/components/sections/Pricing';
 import { FinalCTA } from '@/components/sections/FinalCTA';
 import { FAQ_ITEMS } from '@/lib/constants';
@@ -58,6 +59,7 @@ export default function Home() {
         <Features />
         <SocialProof />
         <AllInOne />
+        <GoogleAgenda />
         <FAQ />
         {/* <Pricing /> */}
         <FinalCTA />

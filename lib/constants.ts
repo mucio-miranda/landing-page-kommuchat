@@ -6,6 +6,8 @@ export const NAV_LINKS = [
   { label: 'Como funciona', href: '#como-funciona' },
   { label: 'Resultados', href: '#resultados' },
   { label: 'Recursos', href: '#recursos' },
+  { label: 'Google Agenda', href: '#google-agenda' },
+  { label: 'Privacidade', href: '/privacidade' },
 ] as const;
 
 export const HERO = {
